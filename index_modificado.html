@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Salón de Belleza Loli Gómez</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: #f8f5ef;
+    color: #171717;
+}
+
+
+/* CABECERA */
+
+header {
+    background: #111111;
+    color: #d9b86c;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d9b86c;
+}
+
+
+/* CUENTA */
+
+.cuenta-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cuenta {
+    color: #d9b86c;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    border: 1px solid #d9b86c;
+    padding: 9px 14px;
+}
+
+.cuenta:hover {
+    background: #d9b86c;
+    color: #111;
+}
+
+.cerrar-sesion {
+    display: none;
+    background: transparent;
+    color: #aaa;
+    border: none;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+}
+
+.cerrar-sesion:hover {
+    color: #d9b86c;
+}
+
+
+/* PORTADA */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+
+    background:
+        linear-gradient(
+            rgba(248,245,239,0.92),
+            rgba(248,245,239,0.92)
+        );
+}
+
+.hero h1 {
+    font-size: 70px;
+    font-weight: normal;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-family: Arial, sans-serif;
+    font-size: 19px;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.boton {
+    display: inline-block;
+    background: #111;
+    color: #d9b86c;
+    padding: 17px 35px;
+    text-decoration: none;
+    border: 1px solid #d9b86c;
+    font-family: Arial, sans-serif;
+    letter-spacing: 1px;
+}
+
+.boton:hover {
+    background: #d9b86c;
+    color: #111;
+}
+
+
+/* SERVICIOS */
+
+.servicios {
+    padding: 100px 8%;
+    background: white;
+    text-align: center;
+}
+
+.titulo-seccion {
+    font-size: 45px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.subtitulo {
+    font-family: Arial, sans-serif;
+    color: #777;
+    margin-bottom: 50px;
+}
+
+.servicios-contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.servicio {
+    width: 280px;
+    padding: 40px 25px;
+    border: 1px solid #dfcfaa;
+    background: #faf8f3;
+}
+
+.servicio h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.servicio p {
+    font-family: Arial, sans-serif;
+    color: #666;
+}
+
+
+/* RESERVAS */
+
+.reservas {
+    padding: 100px 20px;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+.reservas h2 {
+    font-size: 45px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.reservas p {
+    font-family: Arial, sans-serif;
+    color: #ccc;
+    margin-bottom: 35px;
+}
+
+
+/* CONTACTO */
+
+.contacto {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.contacto p {
+    font-family: Arial, sans-serif;
+    margin-top: 15px;
+    color: #666;
+}
+
+
+/* PIE */
+
+footer {
+    background: #111;
+    color: #aaa;
+    text-align: center;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+
+/* MÓVIL */
+
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .titulo-seccion,
+    .reservas h2 {
+        font-size: 35px;
+    }
+
+}
+
+
+/* =================================================
+   MI CUENTA
+================================================= */
+
+.mi-cuenta {
+    display: none;
+    padding: 100px 20px;
+    background: #f8f5ef;
+    text-align: center;
+}
+
+.cuenta-contenido {
+    max-width: 900px;
+    margin: auto;
+}
+
+.cuenta-contenido h2 {
+    font-size: 45px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.correo-usuario {
+    font-family: Arial, sans-serif;
+    color: #777;
+    margin-bottom: 45px;
+}
+
+.lista-reservas-cliente {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+}
+
+.reserva-cliente {
+    background: white;
+    border: 1px solid #dfcfaa;
+    padding: 25px;
+}
+
+.reserva-cliente .codigo {
+    color: #a98232;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.reserva-cliente p {
+    font-family: Arial, sans-serif;
+    color: #555;
+    margin: 8px 0;
+}
+
+.cancelar-reserva {
+    margin-top: 15px;
+    padding: 10px 18px;
+    background: #111;
+    color: #d9b86c;
+    border: 1px solid #d9b86c;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+}
+
+.cancelar-reserva:hover {
+    background: #d9b86c;
+    color: #111;
+}
+
+.sin-reservas {
+    background: white;
+    border: 1px solid #dfcfaa;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    color: #777;
+}
+
+.error-reservas {
+    background: white;
+    border: 1px solid #c99;
+    padding: 25px;
+    font-family: Arial, sans-serif;
+    color: #8c2222;
+}
+
+/* =================================================
+   ESTILOS DE ACCESO (REGISTRO Y LOGIN)
+================================================= */
+
+.seccion-auth {
+    display: none;
+    padding: 80px 20px;
+    background: #faf8f3;
+    text-align: center;
+    border-top: 1px solid #dfcfaa;
+    border-bottom: 1px solid #dfcfaa;
+}
+
+.auth-card {
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    border: 1px solid #dfcfaa;
+    padding: 40px 30px;
+    text-align: left;
+}
+
+.campo {
+    margin-bottom: 20px;
+}
+
+.campo label {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    color: #444;
+    margin-bottom: 8px;
+}
+
+.campo input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dfcfaa;
+    background: #faf8f3;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #111;
+}
+
+.campo input:focus {
+    outline: none;
+    border-color: #a98232;
+    background: #fff;
+}
+
+.boton-submit {
+    width: 100%;
+    padding: 14px;
+    background: #111;
+    color: #d9b86c;
+    border: 1px solid #d9b86c;
+    font-family: Arial, sans-serif;
+    letter-spacing: 1px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.boton-submit:hover {
+    background: #d9b86c;
+    color: #111;
+}
+
+.toggle-texto {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    color: #666;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.toggle-texto button {
+    background: none;
+    border: none;
+    color: #a98232;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    text-decoration: underline;
+}
+
+.msg-error {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    color: #8c2222;
+    margin-top: 15px;
+    text-align: center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+LG · SALÓN DE BELLEZA
+</div>
+
+<nav>
+
+<a href="#inicio">
+Inicio
+</a>
+
+<a href="#servicios">
+Servicios
+</a>
+
+<a href="#reservar">
+Reservar
+</a>
+
+<a href="#contacto">
+Contacto
+</a>
+
+<div class="cuenta-area">
+
+<a
+href="login.html"
+class="cuenta"
+id="botonCuenta"
+>
+INICIAR SESIÓN 
+</a>
+
+<button
+class="cerrar-sesion"
+id="botonCerrar"
+>
+CERRAR SESIÓN 
+</button>
+
+</div>
+
+</nav>
+
+</header>
+
+<section
+class="hero"
+id="inicio"
+>
+
+<div>
+
+<h1>
+Loli Gómez
+</h1>
+
+<p>
+Salón de Belleza
+</p>
+
+<a
+href="#reservar"
+class="boton"
+>
+RESERVAR CITA 
+</a>
+
+</div>
+
+</section>
+
+
+<!-- PANEL DE REGISTRO Y LOGIN (SOLO SI NO HAY SESIÓN) -->
+<section class="seccion-auth" id="seccionAuth">
+
+    <!-- FORMULARIO DE REGISTRO -->
+    <div class="auth-card" id="boxRegistro">
+        <h2 class="titulo-seccion" style="font-size: 32px; text-align: center;">Crear una cuenta</h2>
+        <p class="subtitulo" style="margin-bottom: 30px; text-align: center;">Regístrate para gestionar tus reservas fácilmente.</p>
+
+        <form id="formRegistro">
+            <div class="campo">
+                <label for="regNombre">Nombre completo</label>
+                <input type="text" id="regNombre" required placeholder="Tu nombre y apellidos">
+            </div>
+
+            <div class="campo">
+                <label for="regTelefono">Teléfono</label>
+                <input type="tel" id="regTelefono" required placeholder="Tu número de teléfono">
+            </div>
+
+            <div class="campo">
+                <label for="regEmail">Correo electrónico</label>
+                <input type="email" id="regEmail" required placeholder="tu@email.com">
+            </div>
+
+            <div class="campo">
+                <label for="regPassword">Contraseña</label>
+                <input type="password" id="regPassword" required placeholder="Mínimo 6 caracteres">
+            </div>
+
+            <button type="submit" class="boton-submit" id="btnRegistro">
+                REGISTRARME
+            </button>
+
+            <div class="msg-error" id="msgRegistro"></div>
+        </form>
+
+        <div class="toggle-texto">
+            ¿Ya tienes cuenta? <button type="button" id="btnMostrarLogin">Inicia sesión aquí</button>
+        </div>
+    </div>
+
+    <!-- FORMULARIO DE LOGIN -->
+    <div class="auth-card" id="boxLogin" style="display: none;">
+        <h2 class="titulo-seccion" style="font-size: 32px; text-align: center;">Iniciar Sesión</h2>
+        <p class="subtitulo" style="margin-bottom: 30px; text-align: center;">Accede a tu cuenta de cliente.</p>
+
+        <form id="formLogin">
+            <div class="campo">
+                <label for="loginEmail">Correo electrónico</label>
+                <input type="email" id="loginEmail" required placeholder="tu@email.com">
+            </div>
+
+            <div class="campo">
+                <label for="loginPassword">Contraseña</label>
+                <input type="password" id="loginPassword" required placeholder="Tu contraseña">
+            </div>
+
+            <button type="submit" class="boton-submit" id="btnLogin">
+                INICIAR SESIÓN
+            </button>
+
+            <div class="msg-error" id="msgLogin"></div>
+        </form>
+
+        <div class="toggle-texto">
+            ¿No tienes cuenta? <button type="button" id="btnMostrarRegistro">Regístrate gratis aquí</button>
+        </div>
+    </div>
+
+</section>
+
+
+<section
+class="servicios"
+id="servicios"
+>
+
+<h2 class="titulo-seccion">
+Nuestros servicios
+</h2>
+
+<p class="subtitulo">
+Descubre nuestros tratamientos de belleza.
+</p>
+
+<div class="servicios-contenedor">
+
+<div class="servicio">
+
+<h3>
+Manicura
+</h3>
+
+<p>
+Cuidado de uñas, cutículas y esmaltado profesional para lucir unas manos impecables.
+</p>
+
+</div>
+
+<div class="servicio">
+
+<h3>
+Depilacion con cera
+</h3>
+
+<p>
+Técnica suave y eficaz para una piel suave, duradera y cuidada.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- MI CUENTA -->
+<section
+    class="mi-cuenta"
+    id="cuenta"
+>
+    <div class="cuenta-contenido">
+        <h2>Mi cuenta</h2>
+        <p class="correo-usuario" id="correoUsuario"></p>
+        <div class="lista-reservas-cliente" id="misReservas">
+            <p class="sin-reservas">Cargando tus reservas...</p>
+        </div>
+    </div>
+</section>
+
+
+<section
+class="reservas"
+id="reservar"
+>
+
+<h2>
+Reserva tu cita
+</h2>
+
+<p>
+Elige el servicio, el día y la hora que prefieras.
+</p>
+
+<a
+href="reservar.html"
+class="boton"
+id="botonReservar"
+>
+RESERVAR AHORA 
+</a>
+
+</section>
+
+<section
+class="contacto"
+id="contacto"
+>
+
+<h2 class="titulo-seccion">
+Contacto
+</h2>
+
+<p>
+Ponte en contacto con nosotros.
+</p>
+
+</section>
+
+<footer>
+
+© 2026 Salón de Belleza Loli Gómez
+
+</footer>
+
+<script type="module">
+
+import {
+    createClient
+} from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
+
+const SUPABASE_URL =
+"https://fjiqdlegwmxlmrrxkjrn.supabase.co";
+
+const SUPABASE_KEY =
+"sb_publishable_pRUJ7HRMEUVsBTT0OoB0oA_eDxYqdUT";
+
+const supabase =
+createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY
+);
+
+
+/* =================================================
+   ELEMENTOS
+================================================= */
+
+const botonCuenta =
+document.getElementById("botonCuenta");
+
+const botonCerrar =
+document.getElementById("botonCerrar");
+
+const seccionCuenta =
+document.getElementById("cuenta");
+
+const seccionAuth =
+document.getElementById("seccionAuth");
+
+const boxRegistro =
+document.getElementById("boxRegistro");
+
+const boxLogin =
+document.getElementById("boxLogin");
+
+const correoUsuario =
+document.getElementById("correoUsuario");
+
+const misReservas =
+document.getElementById("misReservas");
+
+
+/* =================================================
+   INTERRUPTOR REGISTRO / LOGIN
+================================================= */
+
+document.getElementById("btnMostrarLogin").addEventListener("click", () => {
+    boxRegistro.style.display = "none";
+    boxLogin.style.display = "block";
+});
+
+document.getElementById("btnMostrarRegistro").addEventListener("click", () => {
+    boxLogin.style.display = "none";
+    boxRegistro.style.display = "block";
+});
+
+
+/* =================================================
+   SEGURIDAD PARA TEXTO
+================================================= */
+
+function escapeHtml(texto) {
+    return String(texto ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+}
+
+
+/* =================================================
+   COMPROBAR SESIÓN
+================================================= */
+
+async function comprobarSesion() {
+
+    const {
+        data: { session }
+    } = await supabase.auth.getSession();
+
+    if (session) {
+
+        botonCuenta.textContent =
+            "MI CUENTA";
+
+        botonCuenta.href =
+            "#cuenta";
+
+        botonCerrar.style.display =
+            "inline-block";
+
+        seccionAuth.style.display =
+            "none";
+
+        cargarCuenta(session.user);
+
+    } else {
+
+        botonCuenta.textContent =
+            "INICIAR SESIÓN";
+
+        botonCuenta.href =
+            "login.html";
+
+        botonCerrar.style.display =
+            "none";
+
+        seccionCuenta.style.display =
+            "none";
+
+        seccionAuth.style.display =
+            "block";
+    }
+}
+
+
+/* =================================================
+   CARGAR CUENTA
+================================================= */
+
+async function cargarCuenta(usuario) {
+
+    seccionCuenta.style.display =
+        "block";
+
+    correoUsuario.textContent =
+        usuario.email || "";
+
+    misReservas.innerHTML = `
+        <p class="sin-reservas">
+            Cargando tus reservas...
+        </p>
+    `;
+
+    const {
+        data,
+        error
+    } = await supabase
+        .from("reservas")
+        .select("*")
+        .eq("user_id", usuario.id)
+        .order("fecha", { ascending: true })
+        .order("hora", { ascending: true });
+
+    if (error) {
+
+        console.error(
+            "Error cargando reservas:",
+            error
+        );
+
+        misReservas.innerHTML = `
+            <div class="error-reservas">
+                No se han podido cargar tus reservas.
+                <br><br>
+                ${escapeHtml(error.message)}
+            </div>
+        `;
+
+        return;
+    }
+
+    mostrarReservas(data || []);
+}
+
+
+/* =================================================
+   MOSTRAR RESERVAS
+================================================= */
+
+function mostrarReservas(reservas) {
+
+    if (reservas.length === 0) {
+
+        misReservas.innerHTML = `
+            <div class="sin-reservas">
+                No tienes ninguna reserva.
+            </div>
+        `;
+
+        return;
+    }
+
+    misReservas.innerHTML = "";
+
+    reservas.forEach(function(reserva) {
+
+        const elemento =
+            document.createElement("div");
+
+        elemento.className =
+            "reserva-cliente";
+
+        elemento.innerHTML = `
+
+            <div class="codigo">
+                Código:
+                ${escapeHtml(reserva.codigo)}
+            </div>
+
+            <p>
+                <strong>Servicio:</strong>
+                ${escapeHtml(reserva.servicio)}
+            </p>
+
+            <p>
+                <strong>Fecha:</strong>
+                ${escapeHtml(reserva.fecha)}
+            </p>
+
+            <p>
+                <strong>Hora:</strong>
+                ${escapeHtml(reserva.hora)}
+            </p>
+
+            <p>
+                <strong>Precio:</strong>
+                ${Number(reserva.precio || 0).toFixed(2)} €
+            </p>
+
+            <button
+                class="cancelar-reserva"
+                data-id="${escapeHtml(reserva.id)}"
+            >
+                CANCELAR RESERVA
+            </button>
+        `;
+
+        elemento
+            .querySelector(".cancelar-reserva")
+            .addEventListener(
+                "click",
+                function() {
+                    cancelarReserva(reserva.id);
+                }
+            );
+
+        misReservas.appendChild(elemento);
+    });
+}
+
+
+/* =================================================
+   CANCELAR RESERVA
+================================================= */
+
+async function cancelarReserva(id) {
+
+    if (!confirm(
+        "¿Seguro que quieres cancelar esta reserva?"
+    )) {
+        return;
+    }
+
+    const {
+        error
+    } = await supabase
+        .from("reservas")
+        .delete()
+        .eq("id", id);
+
+    if (error) {
+
+        console.error(
+            "Error cancelando reserva:",
+            error
+        );
+
+        alert(
+            "No se ha podido cancelar la reserva: " +
+            error.message
+        );
+
+        return;
+    }
+
+    alert(
+        "Reserva cancelada correctamente."
+    );
+
+    const {
+        data: { user }
+    } = await supabase.auth.getUser();
+
+    if (user) {
+        await cargarCuenta(user);
+    }
+}
+
+
+/* =================================================
+   FORMULARIO DE REGISTRO
+================================================= */
+
+document.getElementById("formRegistro").addEventListener("submit", async (e) => {
+    e.preventDefault();
+
+    const msgRegistro = document.getElementById("msgRegistro");
+    const btnRegistro = document.getElementById("btnRegistro");
+
+    msgRegistro.textContent = "";
+    btnRegistro.disabled = true;
+    btnRegistro.textContent = "REGISTRANDO...";
+
+    const nombre = document.getElementById("regNombre").value.trim();
+    const telefono = document.getElementById("regTelefono").value.trim();
+    const email = document.getElementById("regEmail").value.trim();
+    const password = document.getElementById("regPassword").value;
+
+    try {
+        const { data, error } = await supabase.auth.signUp({
+            email: email,
+            password: password,
+            options: {
+                data: {
+                    nombre: nombre,
+                    telefono: telefono
+                }
+            }
+        });
+
+        if (error) throw error;
+
+        alert("¡Registro completado! Tu sesión se ha iniciado.");
+        window.location.reload();
+
+    } catch (err) {
+        console.error("Error en el registro:", err);
+        msgRegistro.textContent = "Error: " + err.message;
+    } finally {
+        btnRegistro.disabled = false;
+        btnRegistro.textContent = "REGISTRARME";
+    }
+});
+
+
+/* =================================================
+   FORMULARIO DE LOGIN
+================================================= */
+
+document.getElementById("formLogin").addEventListener("submit", async (e) => {
+    e.preventDefault();
+
+    const msgLogin = document.getElementById("msgLogin");
+    const btnLogin = document.getElementById("btnLogin");
+
+    msgLogin.textContent = "";
+    btnLogin.disabled = true;
+    btnLogin.textContent = "ENTRANDO...";
+
+    const email = document.getElementById("loginEmail").value.trim();
+    const password = document.getElementById("loginPassword").value;
+
+    try {
+        const { data, error } = await supabase.auth.signInWithPassword({
+            email: email,
+            password: password
+        });
+
+        if (error) throw error;
+
+        window.location.reload();
+
+    } catch (err) {
+        console.error("Error en login:", err);
+        msgLogin.textContent = "Error: " + err.message;
+    } finally {
+        btnLogin.disabled = false;
+        btnLogin.textContent = "INICIAR SESIÓN";
+    }
+});
+
+
+/* =================================================
+   CERRAR SESIÓN
+================================================= */
+
+botonCerrar.addEventListener(
+    "click",
+    async function() {
+
+        const {
+            error
+        } = await supabase.auth.signOut();
+
+        if (error) {
+
+            console.error(
+                "Error al cerrar sesión:",
+                error
+            );
+
+            return;
+        }
+
+        window.location.reload();
+    }
+);
+
+
+/* =================================================
+   CAMBIOS DE SESIÓN
+================================================= */
+
+supabase.auth.onAuthStateChange(
+    function() {
+        comprobarSesion();
+    }
+);
+
+
+/* =================================================
+   INICIAR
+================================================= */
+
+comprobarSesion();
+
+</script>
+
+</body>
+
+</html>
